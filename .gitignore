@@ -1,0 +1,7 @@
+replay/rime_replay
+__pycache__/
+*.pyc
+dist/
+build/
+.venv/
+uv.lock
