@@ -199,6 +199,12 @@ python3 -m nova_eval.score out.tsv
 
 每个领域 250 句（`csc-lemon-gam` 236 句），单个领域的 95% 置信区间约为 ±5 个百分点，看大趋势即可。
 
+## 交流群
+
+QQ 群「星语输入法交流群1」，群号 **1130358110**。用法交流、方案和插件分享都可以在群里聊；bug 和功能建议请提到 issues，方便跟进。
+
+<img src="https://raw.githubusercontent.com/nova-ime/.github/main/profile/qq-group.png" width="220" alt="星语输入法交流群1 二维码，群号 1130358110">
+
 ## 许可
 
 - 代码（`nova_eval/`、`replay/`、`tools/`）：MIT，见 [LICENSE](LICENSE)。
